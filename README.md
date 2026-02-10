@@ -23,4 +23,5 @@ I'm motivated, detail-oriented, and open to teamwork and continuous learning.
 
 ### 🔗 Connect with me
 - LinkedIn: www.linkedin.com/in/irem-pek-13720a374
+- E-Mail: irempekk34@gmail.com
 
